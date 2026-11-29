@@ -95,7 +95,8 @@ Not covered in the labs due to lack of time, but great NuGet package and example
 
 ### ASP .NET
 
-Note
+> [!note]
+> This topic wasn't covered in the course material, but it is closely related to the .NET ecosystem. You'll need to explore it on your own, but in return it earns a high score.
 
 The ASP .NET topic will be covered in the on the lecture before the project exam. If you have knowlegde in Javascript, you can use it, but it's not part of this curriculum. You can connect the dots.
 
