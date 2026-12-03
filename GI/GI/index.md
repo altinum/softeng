@@ -5,6 +5,8 @@
 | Tárgykód         | `INSA039NMBB`<br>`INSA039NMBB` Szoftver-technológia II. (régi tárgykód) |
 | Oktatók          | Dr. Mátyus Bálint<br>Dr. Mohácsi László<br>Lakatos Léna Hanna           |
 | Egyéb információ | [[Tantargyi követelmények]] <br>[[ZH értékelés szabályai]]                      |
+>[!IMPORTANT]
+>Kikerültek az [[Eredmények]]
 
 > [!IMPORTANT]
 > Kedves kollégák! 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BDA/Results/Midterm 1 results.md",
+                "file": "GI/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Midterm 1 results"
+              "title": "index"
             }
           }
         ]
@@ -185,9 +185,12 @@
       "bases:Új bázis létrehozása": false
     }
   },
-  "active": "2059514d1151ed51",
+  "active": "b5b76bec9d93ed1a",
   "lastOpenFiles": [
+    "GI/Zárthelyik/Eredmények.md",
+    "GI/index.md",
     "BDA/Results/Midterm 1 results.md",
+    "GI/Névtelen",
     "BDA/Labs/Ⓑ Project midterm/Pricing Table.md",
     "BDA/Labs/Ⓐ MCP and Practice/LLM and MCP.md",
     "GI/Gyakorlati feladatok/Ⓐ LLM és MCP/MCP szolgáltatás készítése.md",
@@ -219,12 +222,9 @@
     "BDA/Lecture notes/⑤ Excel/Excel DNA with Examples.md",
     "BDA/Lecture notes/⑤ Excel/Excel COM automation.md",
     "BDA/Lecture notes/⑤ Excel/_Excel programing.md",
-    "BDA/Lecture notes/④ Excel/Excel COM automation in CSharp.md",
-    "BDA/Lecture notes/④ Excel/Excel VSTO.md",
     "BDA/Lecture notes/④ Excel/New Text Document.txt",
     "BDA/Lecture notes/④ DB & Markdown",
     "GI/Gyakorlati feladatok/⑥ XML állományok kezelése/New Text Document.txt",
-    "GI/Gyakorlati feladatok/⑥ XML állományok kezelése/Segédanyagok",
     "GI/Előadás jegyzetek/➄ Business as usual/Alvinci/1.JPG",
     "GI/Gyakorlati feladatok/_④ Adatok rögzítése validált űrlapon/1615051267868.png",
     "BDA/Labs/➄ Microsimulation/image002.jpg",
